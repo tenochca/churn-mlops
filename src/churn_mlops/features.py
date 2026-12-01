@@ -23,7 +23,7 @@ def build_preprocessor() -> ColumnTransformer:
     "Preps the transformers to be used in the pipeline"
 
     processor = ColumnTransformer([
-        ("imputer", SimpleImputer(), NUMERICAL_FEATURES),
+        ("imputer", SimpleImputer(strategy="constant", fill_value=0), NUMERICAL_FEATURES),
         ("scaler", StandardScaler(), NUMERICAL_FEATURES),
         ("onehot", OneHotEncoder(handle_unknown='ignore'), CATEGORICAL_FEATURES)
     ])

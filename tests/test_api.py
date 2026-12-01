@@ -14,7 +14,7 @@ def test_predict_valid():
     with TestClient(app) as client:
         r = client.post("/post", json=VALID)
         assert r.status_code == 200
-        assert 0 <= r.json()["churn_probability"] <== 1
+        assert 0 <= r.json()["churn_probability"] <= 1
 
 def test_predict_rejects_bad_contract():
     with TestClient(app) as client:
