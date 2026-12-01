@@ -17,7 +17,7 @@ def fit_pipeline():
 
 def test_pipeline_predicts_probabilities(fit_pipeline):
     pipeline, X = fit_pipeline
-    probs = pipeline.predict_proba()[:, 1]
+    probs = pipeline.predict_proba(X)[:, 1]
     assert len(probs) == len(X)
     assert ((probs >= 0) & (probs <=1)).all()
 
