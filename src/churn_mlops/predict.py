@@ -12,7 +12,7 @@ THRESHOLD = 0.5
 def load_model():
     mlflow.set_tracking_uri(MLFLOW_TRACKING_URI)
     return mlflow.sklearn.load_model(
-        MODEL_URI
+        MODEL_URI,
     )
 
 def predict(records: list[dict], threshold: float = THRESHOLD) -> list[dict]:

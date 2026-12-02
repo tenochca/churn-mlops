@@ -10,7 +10,7 @@ from sklearn.metrics import (
     roc_auc_score,
 )
 
-from churn_mlops.config import RAW_DATA_PATH
+from churn_mlops.config import RAW_DATA_PATH, SKOPS_TRUSTED_TYPES
 from churn_mlops.data import load_data, split_data
 from churn_mlops.features import build_pipeline, build_preprocessor
 
@@ -57,7 +57,7 @@ def train_and_log(clf: ClassifierMixin, run_name: str, params: dict | None = Non
             pipeline,
             name="model",
             registered_model_name="churn_model",
-            skops_trusted_types=["sklearn.tree._tree.Tree"],
+            skops_trusted_types=SKOPS_TRUSTED_TYPES,
         )
 
     return pipeline, metrics

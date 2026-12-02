@@ -11,3 +11,5 @@ MODEL_URI = os.getenv("CHURN_MODEL_URI", f"models:/{REGISTERED_MODEL_NAME}@best"
 
 FIXTURES_DIR = PROJECT_ROOT / "tests" / "fixtures"
 SAMPLE_DATA_DIR = FIXTURES_DIR / "sample.csv"
+
+SKOPS_TRUSTED_TYPES = ["sklearn.tree._tree.Tree", "numpy.dtype"]
