@@ -1,7 +1,7 @@
 channels:
 - conda-forge
 dependencies:
-- python=3.14.7
+- python=3.14.10
 - pip
 - pip:
   - aiohappyeyeballs==2.7.1
