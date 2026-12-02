@@ -27,15 +27,15 @@ def standardize_missing(X):
     return np.where(pd.isna(X), np.nan, X)
 
 def build_preprocessor() -> ColumnTransformer:
-    "Preps the transformers to be used in the pipeline"
-
-    processor = ColumnTransformer([
-        ("imputer", SimpleImputer(missing_values=np.nan, strategy="constant", fill_value=0), NUMERICAL_FEATURES),
-        ("scaler", StandardScaler(), NUMERICAL_FEATURES),
-        ("onehot", OneHotEncoder(handle_unknown='ignore'), CATEGORICAL_FEATURES)
+    numeric = Pipeline([
+        ("imputer", SimpleImputer(strategy="constant", fill_value=0)),
+        ("scaler", StandardScaler()),
     ])
 
-    return processor
+    return ColumnTransformer([
+        ("num", numeric, NUMERICAL_FEATURES),
+        ("onehot", OneHotEncoder(handle_unknown="ignore"), CATEGORICAL_FEATURES),
+    ])
 
 def build_pipeline(processor: ColumnTransformer, classifier: Any) -> Pipeline:
     "Assembles the pipeline with preprocessing and model steps"
