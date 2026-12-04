@@ -1,3 +1,4 @@
+[![CI](https://github.com/tenochca/churn-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/tenochca/churn-mlops/actions/workflows/ci.yml)
 # Churn MLOps
 
 An end-to-end MLOps project that takes a customer churn model from training to a validated prediction API. The model is intentionally simple; the focus is the workflow around it: reproducible environments, experiment tracking, a model registry, and serving.
