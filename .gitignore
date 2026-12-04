@@ -12,3 +12,4 @@ wheels/
 # mlflow
 mlflow.db
 mlruns/
+models/
