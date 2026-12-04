@@ -1,6 +1,3 @@
-from fastapi.testclient import TestClient
-from churn_mlops.api import app
-
 VALID = {
       "gender": "Female", "SeniorCitizen": 0, "Partner": "Yes", "Dependents": "No",
       "tenure": 2, "PhoneService": "Yes", "MultipleLines": "No",

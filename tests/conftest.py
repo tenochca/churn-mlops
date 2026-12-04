@@ -1,5 +1,3 @@
-from pathlib import Path
-
 import mlflow.sklearn
 import pytest
 from sklearn.linear_model import LogisticRegression

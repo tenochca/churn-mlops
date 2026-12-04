@@ -77,8 +77,8 @@ def main():
     }
     log_reg = LogisticRegression(**log_reg_params)
     rf = RandomForestClassifier(**rf_params)
-    _, rf_metrics = train_and_log(rf, run_name="random_forest", params=rf_params)
-    _, log_reg_metrics = train_and_log(log_reg, run_name="log_reg", params=log_reg_params)
+    _, _rf_metrics = train_and_log(rf, run_name="random_forest", params=rf_params)
+    _, _log_reg_metrics = train_and_log(log_reg, run_name="log_reg", params=log_reg_params)
 
 if __name__ == "__main__":
     main()
