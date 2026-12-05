@@ -33,3 +33,7 @@ dev = [
     "ruff>=0.17.6",
     "seaborn>=0.13.2",
 ]
+ui = [
+    "gradio>=6.33.0",
+    "requests>=2.34.2",
+]
