@@ -61,16 +61,14 @@ uv run mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 API docs are at http://localhost:8000/docs.
 
-### Run with Docker
-
-The image contains an exported copy of the best model, so the container needs no MLflow database.
+### Run the full stack (API + UI)
 
 ```bash
 uv run python scripts/export_model.py
-docker build -t churn-api .
-docker run --rm -p 8000:8000 churn-api
+docker compose up --build
 ```
 
+UI at http://localhost:7860, API docs at http://localhost:8000/docs.
 ### Tests, lint, and the quality gate
 
 ```bash
