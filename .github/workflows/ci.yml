@@ -60,9 +60,6 @@ jobs:
       - name: Build image
         run: docker build -t churn-api .
 
-      - name: Build compose stack
-        run: docker compose build
-
       - name: Smoke test the container
         run: |
           docker run -d --name churn -p 8000:8000 churn-api
@@ -72,3 +69,10 @@ jobs:
           done
           curl -sf localhost:8000/health
           docker logs churn
+
+      - name: Stop smoke-test container
+        if: always()
+        run: docker rm -f churn
+
+      - name: Build compose stack
+        run: docker compose build
