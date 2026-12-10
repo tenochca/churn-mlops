@@ -4,6 +4,9 @@
 
 An end-to-end MLOps project that takes a customer churn model from training to a containerized, tested prediction API. The model is intentionally simple; the focus is the workflow around it: reproducible environments, experiment tracking, a model registry, CI with a model-quality gate, and serving.
 
+<img width="1910" height="986" alt="chrurn_ui" src="https://github.com/user-attachments/assets/9362503f-4bb3-4018-9d2b-1bd2698e12bc" />
+<img width="1915" height="955" alt="churn_ui2" src="https://github.com/user-attachments/assets/1cfb5866-8b44-415c-aadb-1e6016cdc34d" />
+
 ## What it does
 
 - Trains and compares a random forest and a logistic regression on the Telco Customer Churn dataset
