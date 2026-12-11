@@ -1,0 +1,25 @@
+artifact_path: /home/tenochca/Projects/churn-mlops/mlruns/2/models/m-ef5d6f8fef87405f8341c6a5831f745c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+    - numpy.dtype
+mlflow_version: 3.18.0
+model_id: m-ef5d6f8fef87405f8341c6a5831f745c
+model_size_bytes: 15437595
+model_uuid: m-ef5d6f8fef87405f8341c6a5831f745c
+prompts: null
+run_id: 065a0f7921dd40a69de6bc6f9d20b441
+utc_time_created: '2026-12-02 04:35:21.371731'
