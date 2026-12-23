@@ -1,6 +1,6 @@
 [![CI](https://github.com/tenochca/churn-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/tenochca/churn-mlops/actions/workflows/ci.yml)
 
-# Churn MLOps
+# Churn MLOps - [Demo Link](https://churn-demo.thankfulrock-6d3a704a.westus3.azurecontainerapps.io)
 
 An end-to-end MLOps project that takes a customer churn model from training to a containerized, tested prediction API. The model is intentionally simple; the focus is the workflow around it: reproducible environments, experiment tracking, a model registry, CI with a model-quality gate, and serving.
 
